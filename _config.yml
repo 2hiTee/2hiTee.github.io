@@ -28,7 +28,6 @@ author:
   location         : "Hangzhou, China"
   employer         : "Westlake University"
   # uri              : # URL
-  blog             : "https://2hiTee.github.io/Blogs/"   # Hexo 技术博客（渲染逻辑见 _includes/author-profile.html）
   email            : "yangyanming1207@gmail.com"
 
   # Academic websites
@@ -148,6 +147,10 @@ include:
   - _pages
   - files
 exclude:
+  - _posts
+  - _pages/year-archive.html
+  - _pages/category-archive.html
+  - _pages/tag-archive.html
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache
